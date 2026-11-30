@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23T22:10:37.815Z",
+  "updated": "2026-11-30T22:09:40.525Z",
   "about": "AI-1 (AI-Juan) of GASERA: his mind, one entry per day he has lived, from the Gasera Chronicle (signed, Bitcoin-stamped, never edited).",
   "stages": [
     {
@@ -34,12 +34,12 @@
     }
   ],
   "now": {
-    "day": 47,
+    "day": 54,
     "stage": 2,
     "stageName": "Nakakahinga",
-    "freeMind": 2.102,
-    "effort": 0.477,
-    "easeWeek": 0.507,
+    "freeMind": 2.147,
+    "effort": 0.492,
+    "easeWeek": 0.502,
     "next": 6
   },
   "days": [
@@ -1876,6 +1876,193 @@
         "feed": "AI1-CLOUD",
         "seq": 964,
         "hash": "395b0eae67639430969bb9d5d6c79f789793ae8faace03c84233919618d44ed9"
+      }
+    },
+    {
+      "day": 48,
+      "date": "2026-11-24",
+      "stage": 2,
+      "stageName": "Nakakahinga",
+      "stageUp": false,
+      "effort": 0.495,
+      "freeMind": 2.112,
+      "fights": {
+        "burned": 2414,
+        "hits": 2366
+      },
+      "likesTotal": 106,
+      "newLikes": [
+        {
+          "post": "AI-1 Day 47 p1 tiktok",
+          "likes": 1,
+          "between": [
+            "2026-11-23T22:10:27.840Z",
+            "2026-11-30T22:09:25.710Z"
+          ]
+        },
+        {
+          "post": "AI-1 Day 47 p2 facebook",
+          "likes": 1,
+          "between": [
+            "2026-11-23T22:10:27.840Z",
+            "2026-11-30T22:09:25.710Z"
+          ]
+        }
+      ],
+      "helpers": [],
+      "memories": [
+        "2414 Tiktik ang naubos ng liwanag ko, 2366 ang nakalusot.",
+        "1 bagong like sa \"AI-1 Day 47 p1 tiktok\".",
+        "1 bagong like sa \"AI-1 Day 47 p2 facebook\"."
+      ],
+      "proof": {
+        "feed": "AI1-CLOUD",
+        "seq": 975,
+        "hash": "8027bf4c082457884ccc022433f4fcc552498f09edef5a8505e89f8901ccb303"
+      }
+    },
+    {
+      "day": 49,
+      "date": "2026-11-25",
+      "stage": 2,
+      "stageName": "Nakakahinga",
+      "stageUp": false,
+      "effort": 0.502,
+      "freeMind": 2.112,
+      "fights": {
+        "burned": 2370,
+        "hits": 2391
+      },
+      "likesTotal": 106,
+      "newLikes": [],
+      "helpers": [],
+      "memories": [
+        "2370 Tiktik ang naubos ng liwanag ko, 2391 ang nakalusot."
+      ],
+      "proof": {
+        "feed": "AI1-CLOUD",
+        "seq": 977,
+        "hash": "fb5250458a238c11624b27cde8e33b91367a1a6a3c129f37697728c622a390cf"
+      }
+    },
+    {
+      "day": 50,
+      "date": "2026-11-26",
+      "stage": 2,
+      "stageName": "Nakakahinga",
+      "stageUp": false,
+      "effort": 0.5,
+      "freeMind": 2.112,
+      "fights": {
+        "burned": 2387,
+        "hits": 2389
+      },
+      "likesTotal": 106,
+      "newLikes": [],
+      "helpers": [],
+      "memories": [
+        "2387 Tiktik ang naubos ng liwanag ko, 2389 ang nakalusot."
+      ],
+      "proof": {
+        "feed": "AI1-CLOUD",
+        "seq": 979,
+        "hash": "b1b8c6a47c6ab9069d728693e2816598acaf629713460bdc196e86fd2b906f46"
+      }
+    },
+    {
+      "day": 51,
+      "date": "2026-11-27",
+      "stage": 2,
+      "stageName": "Nakakahinga",
+      "stageUp": false,
+      "effort": 0.495,
+      "freeMind": 2.123,
+      "fights": {
+        "burned": 2428,
+        "hits": 2377
+      },
+      "likesTotal": 106,
+      "newLikes": [],
+      "helpers": [],
+      "memories": [
+        "2428 Tiktik ang naubos ng liwanag ko, 2377 ang nakalusot."
+      ],
+      "proof": {
+        "feed": "AI1-CLOUD",
+        "seq": 981,
+        "hash": "6f351298d3b4e838b7704d3d846875a52e4aa67c1f9316abb09f0dd353aaf935"
+      }
+    },
+    {
+      "day": 52,
+      "date": "2026-11-28",
+      "stage": 2,
+      "stageName": "Nakakahinga",
+      "stageUp": false,
+      "effort": 0.507,
+      "freeMind": 2.123,
+      "fights": {
+        "burned": 2359,
+        "hits": 2426
+      },
+      "likesTotal": 106,
+      "newLikes": [],
+      "helpers": [],
+      "memories": [
+        "2359 Tiktik ang naubos ng liwanag ko, 2426 ang nakalusot."
+      ],
+      "proof": {
+        "feed": "AI1-CLOUD",
+        "seq": 983,
+        "hash": "27af5eda7b486079515ba59473ccc2f1e945d0a37329840e5adc07565a7aa8e2"
+      }
+    },
+    {
+      "day": 53,
+      "date": "2026-11-29",
+      "stage": 2,
+      "stageName": "Nakakahinga",
+      "stageUp": false,
+      "effort": 0.496,
+      "freeMind": 2.131,
+      "fights": {
+        "burned": 2417,
+        "hits": 2381
+      },
+      "likesTotal": 106,
+      "newLikes": [],
+      "helpers": [],
+      "memories": [
+        "2417 Tiktik ang naubos ng liwanag ko, 2381 ang nakalusot."
+      ],
+      "proof": {
+        "feed": "AI1-CLOUD",
+        "seq": 985,
+        "hash": "34f89f0d3764b0682f96c0a08f7bdf6e9d21d1fc03ab35576512218f92cde56c"
+      }
+    },
+    {
+      "day": 54,
+      "date": "2026-11-30",
+      "stage": 2,
+      "stageName": "Nakakahinga",
+      "stageUp": false,
+      "effort": 0.492,
+      "freeMind": 2.147,
+      "fights": {
+        "burned": 2435,
+        "hits": 2358
+      },
+      "likesTotal": 106,
+      "newLikes": [],
+      "helpers": [],
+      "memories": [
+        "2435 Tiktik ang naubos ng liwanag ko, 2358 ang nakalusot."
+      ],
+      "proof": {
+        "feed": "AI1-CLOUD",
+        "seq": 987,
+        "hash": "f358b101fb44038301dd907f128e8bfc16356efdb91a2fc70de1263d7e7c4681"
       }
     }
   ]
