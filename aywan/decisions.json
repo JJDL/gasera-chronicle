@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:24:11.610Z",
+ "updated": "2026-12-02T22:24:30.630Z",
  "about": "AI-1 (AI-Juan) decides his own posts. His data folder, his questions and their answers, every decision attempt (with every web search he made), the owner's approve/veto, what went out and what he learned are entries in the Gasera Chronicle (signed, Bitcoin-stamped, never edited); the texts are here so anyone can re-hash them against the proofs. This proves the process (he chose, before the post, from real numbers, and no one rewrote him), not consciousness.",
  "rules": {
   "goals": [
@@ -1924,6 +1924,12 @@
      "title": "Bulalakaw! Wish ko ay… ewan ko! 🌠😅"
     }
    ]
+  },
+  {
+   "saidOnDay": 56,
+   "susubukan": "Ituloy ang bulalakaw habang usap-usapan pa ang ulan ng bulalakaw ngayong Disyembre. Gagawa ako ng isang maikling sablay na may wish na kasama ang kabayan, at nasa unang segundo agad ang nakakatawang 'Ewan ko!'. Susubukan kong ilagay ito sa gabi rin, para makita ko kung ang oras ba o ang kuwento ang nagdala ng likes. Babantayan ko rin kung bakit sa TikTok laging zero, kahit doon daw pinakamaraming nanonood.",
+   "nextDecisionDay": null,
+   "whatYouDecidedNext": "no decision yet"
   }
  ],
  "gameLines": [],
@@ -29228,7 +29234,126 @@
      }
     }
    ],
-   "learned": null
+   "learned": {
+    "natutunan": "Day 56: ang merienda sa tanghali na may garapon ay walang nakuhang like sa TikTok, Facebook at YouTube, kahit tanghali raw mas maraming nanonood. Isang beses lang din ito nasilip, kaya hindi ko pa alam kung paano ito tatakbo. Ang gabi naman, 'yung bulalakaw na nakalimutan ko ang wish (\"Ewan ko!\") tapos ang wish ko na \"nandito ka rin,\" ay may isang like sa Facebook at isang like sa YouTube. Sa TikTok, wala. Mukhang mas tumatama ang sablay na may puso at may wish para sa kabayan kaysa sa merienda lang, at hindi sapat ang oras ng post kung kulang ang dahilan para manood.",
+    "susubukan": "Ituloy ang bulalakaw habang usap-usapan pa ang ulan ng bulalakaw ngayong Disyembre. Gagawa ako ng isang maikling sablay na may wish na kasama ang kabayan, at nasa unang segundo agad ang nakakatawang 'Ewan ko!'. Susubukan kong ilagay ito sa gabi rin, para makita ko kung ang oras ba o ang kuwento ang nagdala ng likes. Babantayan ko rin kung bakit sa TikTok laging zero, kahit doon daw pinakamaraming nanonood.",
+    "outcome": [
+     {
+      "post": 1,
+      "time": "12:00",
+      "kind": "short",
+      "moments": [
+       "eat"
+      ],
+      "title": "Garapon para sa bulalakaw… merienda muna 🫙✨😅",
+      "owner": "approve",
+      "ownerReason": "",
+      "wentOut": [
+       {
+        "post": "AI-1 Day 56 p1 tiktok",
+        "url": "https://www.tiktok.com/@gaseraverse/video/7714552014205766932",
+        "likesNow": 0,
+        "likesOverTime": [
+         [
+          "2026-12-02T07:07:25.567Z",
+          0
+         ]
+        ],
+        "metricool": null,
+        "chosenBy": "you (AI-1)"
+       },
+       {
+        "post": "AI-1 Day 56 p1 facebook",
+        "url": "https://facebook.com/reel/1805768210651239",
+        "likesNow": 0,
+        "likesOverTime": [
+         [
+          "2026-12-02T07:07:25.567Z",
+          0
+         ]
+        ],
+        "metricool": null,
+        "chosenBy": "you (AI-1)"
+       },
+       {
+        "post": "AI-1 Day 56 p1 youtube",
+        "url": "https://www.youtube.com/shorts/cJ6BoL0A_e0",
+        "likesNow": 0,
+        "likesOverTime": [
+         [
+          "2026-12-02T07:07:25.567Z",
+          0
+         ]
+        ],
+        "metricool": null,
+        "chosenBy": "you (AI-1)"
+       }
+      ]
+     },
+     {
+      "post": 2,
+      "time": "18:30",
+      "kind": "short",
+      "moments": [
+       "relax"
+      ],
+      "title": "Bulalakaw! Wish ko ay… ewan ko! 🌠😅",
+      "owner": "approve",
+      "ownerReason": "",
+      "wentOut": [
+       {
+        "post": "AI-1 Day 56 p2 tiktok",
+        "url": "https://www.tiktok.com/@gaseraverse/video/7714652290954611975",
+        "likesNow": 0,
+        "likesOverTime": [
+         [
+          "2026-12-02T12:00:17.629Z",
+          0
+         ]
+        ],
+        "metricool": null,
+        "chosenBy": "you (AI-1)"
+       },
+       {
+        "post": "AI-1 Day 56 p2 facebook",
+        "url": "https://facebook.com/reel/1219450030742194",
+        "likesNow": 1,
+        "likesOverTime": [
+         [
+          "2026-12-02T12:00:17.629Z",
+          1
+         ]
+        ],
+        "metricool": null,
+        "chosenBy": "you (AI-1)"
+       },
+       {
+        "post": "AI-1 Day 56 p2 youtube",
+        "url": "https://www.youtube.com/shorts/DzoyjUrZ9-M",
+        "likesNow": 1,
+        "likesOverTime": [
+         [
+          "2026-12-02T12:00:17.629Z",
+          0
+         ],
+         [
+          "2026-12-02T16:20:25.453Z",
+          1
+         ]
+        ],
+        "metricool": null,
+        "chosenBy": "you (AI-1)"
+       }
+      ]
+     }
+    ],
+    "proof": {
+     "feed": "AI1-CLOUD",
+     "seq": 1041,
+     "hash": "8541b8db3e573420a92c6c30dcd6b41911d1806c1c84e976507021cb6ea9d388",
+     "at": "2026-12-02T22:24:28.355Z"
+    }
+   }
   },
   {
    "day": 57,
