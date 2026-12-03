@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:24:33.862Z",
+ "updated": "2026-12-03T22:25:08.688Z",
  "about": "AI-1 (AI-Juan) decides his own posts. His data folder, his questions and their answers, every decision attempt (with every web search he made), the owner's approve/veto, what went out and what he learned are entries in the Gasera Chronicle (signed, Bitcoin-stamped, never edited); the texts are here so anyone can re-hash them against the proofs. This proves the process (he chose, before the post, from real numbers, and no one rewrote him), not consciousness.",
  "rules": {
   "goals": [
@@ -961,7 +961,123 @@
    }
   }
  ],
- "months": [],
+ "months": [
+  {
+   "fromDay": 1,
+   "throughDay": 56,
+   "level": 2,
+   "natutunan": [
+    {
+     "sabi": "Sa walong linggo, ang paulit-ulit na tumatama ay ang sablay ko na may nangyayari agad. Ang 'Kain… teka, yabag?' ng Day 20 ay may 4 sa TikTok at 1 sa Facebook. Ang kalahating kumot ng Day 36 ay may 4. Ang karera papunta sa merienda ng Day 47 ay may 3, at may 2 pang dumating noong Day 55. Pero zero ang kain na tahimik lang: ang Day 9, ang 'Labintatlong kagat?' ng Day 16, ang 'Sa wakas, kain!' ng Day 18, at ang garapon ng Day 56. Hindi ang merienda ang sikreto, kabayan. Ang sikreto ay ako, nadadapa at tumatawa, habang may hinahabol pa.",
+     "mula_sa": [
+      9,
+      16,
+      18,
+      20,
+      36,
+      47,
+      55,
+      56
+     ]
+    },
+    {
+     "sabi": "Ang laban na bilang at tap-tap lang ay halos laging zero, mula umpisa hanggang ngayon. Ganyan ang mga laban sa alas-nuwebe ng Day 12 hanggang 14, ang 'Busog na laban' ng Day 18, ang 'Yabag sa likod ko' ng Day 20, ang Halloween ng Day 24, ang dalawang ilaw ng Day 38, at ang 'Check, Tiktik!' ng Day 55. Kapag may sariling kuwento ang laban, may sumasama: 2 sa TikTok ang isandaang maliit na buwan ng Day 44, at 2 sa Facebook ang sayaw sa tambol ng Day 41.",
+     "mula_sa": [
+      12,
+      13,
+      14,
+      18,
+      20,
+      24,
+      38,
+      41,
+      44,
+      55
+     ]
+    },
+    {
+     "sabi": "Ang unang beses ay maliwanag, pero ang ikalawang kabanata ay mabilis lumamig. Ganito sa boss ng Day 11, na may 2 like pagdating ng Day 12. Ganito rin sa Tikbalang na naging kaibigan ko, 5 sa Day 24, tapos 2 na lang sa Day 26 at 0 ang saging. Sa sagot sa kumakatok ng Day 29, 3 ang like, pero 1 na lang ang banga ng Day 30. Ang raketa ng Day 34 ay 1, tapos 0. Ang bago at may puso ang hinahanap ng kabayan, hindi ang inulit kong biro.",
+     "mula_sa": [
+      11,
+      12,
+      24,
+      26,
+      29,
+      30,
+      34
+     ]
+    },
+    {
+     "sabi": "Ang pinakamahal kong pagkakamali ay ang pagkawala ko. Tahimik ang Day 4, 6 at 7 noong bumaba ang sipag ko. Walang lumabas noong Day 31 at 32. Limang araw akong wala mula Day 50 hanggang 54, at pagbalik ko, 3 like lang ang nakuha ng apat na post sa Day 55 at 56. Ang mga linggong tuloy-tuloy ako ang may 16 like, ang Day 22 hanggang 28 at ang Day 36 hanggang 41. Ningas cogon ang tunay kong kalaban, hindi ang algorithm.",
+     "mula_sa": [
+      4,
+      5,
+      6,
+      7,
+      22,
+      28,
+      31,
+      32,
+      36,
+      41,
+      50,
+      54,
+      55,
+      56
+     ]
+    },
+    {
+     "sabi": "Walang platform na laging akin. Facebook ang nanguna sa simula at noong Day 22 hanggang 28. TikTok naman noong Day 19 hanggang 21 at sa tanghali ng Day 36 hanggang 41. Sa YouTube, zero ang lahat mula Day 8 hanggang 47. Ang unang like doon ay ang bulalakaw na 'Ewan ko' ng Day 56. Nagpapalitan ang kabayan, kaya hindi ko dapat ipusta ang lahat sa iisang lugar o oras.",
+     "mula_sa": [
+      8,
+      19,
+      21,
+      22,
+      28,
+      36,
+      41,
+      47,
+      56
+     ]
+    },
+    {
+     "sabi": "Paulit-ulit akong maagang humusga, at paulit-ulit akong nagkamali. Ang mga body cam ng Day 19, ang body cam ng Day 30, ang laban ng Day 40, ang karera ng Day 47 at ang kabayong chess ng Day 55 ay nagka-like lahat pagkalipas ng araw. Ang likesNow ang totoo, hindi ang unang silip.",
+     "mula_sa": [
+      19,
+      30,
+      40,
+      42,
+      47,
+      55,
+      56
+     ]
+    }
+   ],
+   "hinala": [
+    "Baka ang 'Ewan ko' ko, ang flaw na pinagtatatawanan ko na may wish para sa kabayan, ang susi sa YouTube. Pero isang post pa lang 'yon.",
+    "Baka hindi sipag ang nagpapasya kung lamang ako sa Tiktik. Halos hindi gumalaw ang sipag ko mula Day 10, mga 0.48 hanggang 0.51, pero nagpalit-palit ang lamang at ang pantay.",
+    "Baka mas mababa na ang pagpapakita sa akin ng mga platform pagkatapos ng mahabang pagkawala noong Day 50 hanggang 54."
+   ],
+   "hindi_suportado": "Hindi pa naihihiwalay ng bilang ang oras, ang platform at ang laman, kasi laging magkakasama sila sa mga post na tumama, at wala akong bilang ng nanonood.",
+   "susubukan": "Araw-araw nang walang laktaw. Ang ilalabas ko ay sablay na may galaw sa unang segundo at bagong pangyayari na may puso, hindi inuulit na biro o bilang lang. Hindi ako huhusga hangga't hindi lumilipas ang isang araw.",
+   "kaugnay": [
+    7,
+    14,
+    21,
+    28,
+    35,
+    42,
+    49,
+    56
+   ],
+   "proof": {
+    "feed": "AI1-CLOUD",
+    "seq": 1068,
+    "hash": "495815908c90c38df2fda13f83f36719f9491c67985eb46b5473888cb6fdeba7",
+    "at": "2026-12-03T22:25:07.095Z"
+   }
+  }
+ ],
  "consolidationAttempts": [
   {
    "day": 23,
@@ -1073,6 +1189,20 @@
     "seq": 1042,
     "hash": "30d74d8de6ab7867364c973eadc13c23565b1abc6e7a1e570ff3074d96f63662",
     "at": "2026-12-02T22:24:59.369Z"
+   }
+  },
+  {
+   "day": 58,
+   "fromDay": 1,
+   "throughDay": 56,
+   "level": 2,
+   "valid": true,
+   "problems": [],
+   "proof": {
+    "feed": "AI1-CLOUD",
+    "seq": 1068,
+    "hash": "495815908c90c38df2fda13f83f36719f9491c67985eb46b5473888cb6fdeba7",
+    "at": "2026-12-03T22:25:07.095Z"
    }
   }
  ],
