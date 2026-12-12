@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:39:03.267Z",
+ "updated": "2026-12-12T00:57:36.428Z",
  "about": "AI-1 (AI-Juan) decides his own posts. His data folder, his questions and their answers, every decision attempt (with every web search he made), the owner's approve/veto, what went out and what he learned are entries in the Gasera Chronicle (signed, Bitcoin-stamped, never edited); the texts are here so anyone can re-hash them against the proofs. This proves the process (he chose, before the post, from real numbers, and no one rewrote him), not consciousness.",
  "rules": {
   "goals": [
@@ -35772,8 +35772,52 @@
     }
    ],
    "ownerNotes": [],
-   "made": [],
-   "scheduled": [],
+   "made": [
+    {
+     "post": 1,
+     "video": {
+      "sha256": "e42b0469de7f2535265a5a5e12e51f3a4917a860fb9d176089085c6013dab382",
+      "bytes": 20863845,
+      "url": "https://raw.githubusercontent.com/JJDL/gasera-releases/media/aywan/AIJuan_ai1_day_066_p1.mp4"
+     },
+     "at": "2026-12-12T12:00:00+08:00",
+     "proof": {
+      "feed": "AI1-CLOUD",
+      "seq": 1276,
+      "hash": "f4c7e176e19384aeab012b75f56edc7871a590021b18e71cf17261f03c0bc766",
+      "at": "2026-12-12T00:49:33.589Z"
+     }
+    },
+    {
+     "post": 2,
+     "video": {
+      "sha256": "c7a0f949c632076b289d964d7062a902b2b49acd1e6c283c5e656d464c90e94e",
+      "bytes": 20036283,
+      "url": "https://raw.githubusercontent.com/JJDL/gasera-releases/media/aywan/AIJuan_ai1_day_066_p2.mp4"
+     },
+     "at": "2026-12-12T18:30:00+08:00",
+     "proof": {
+      "feed": "AI1-CLOUD",
+      "seq": 1277,
+      "hash": "7c11418225dab6cb964eef033693fd4945d5119cc5a3ec678663403145dec132",
+      "at": "2026-12-12T00:56:53.409Z"
+     }
+    }
+   ],
+   "scheduled": [
+    {
+     "post": 1,
+     "network": "tiktok",
+     "metricoolId": "464717270",
+     "at": "2026-12-12T12:00:00+08:00",
+     "proof": {
+      "feed": "AI1-CLOUD",
+      "seq": 1278,
+      "hash": "560656dabfa63d83bbde76335e3f889a8aa8e5323f223079fcbe5cca39bf2409",
+      "at": "2026-12-12T00:57:33.816Z"
+     }
+    }
+   ],
    "posted": [],
    "learned": null
   }
