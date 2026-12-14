@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T22:11:33.314Z",
+  "updated": "2026-12-14T22:11:16.175Z",
   "about": "AI-1 (AI-Juan) of GASERA: his mind, one entry per day he has lived, from the Gasera Chronicle (signed, Bitcoin-stamped, never edited).",
   "stages": [
     {
@@ -34,12 +34,12 @@
     }
   ],
   "now": {
-    "day": 67,
+    "day": 68,
     "stage": 2,
     "stageName": "Nakakahinga",
     "freeMind": 2.155,
-    "effort": 0.817,
-    "easeWeek": 0.178,
+    "effort": 0.811,
+    "easeWeek": 0.179,
     "next": 6
   },
   "days": [
@@ -2621,6 +2621,49 @@
         "feed": "AI1-CLOUD",
         "seq": 1315,
         "hash": "88f9d0c4e92b13073c79648237cc8f887040406805ef6913863c3467287ec655"
+      }
+    },
+    {
+      "day": 68,
+      "date": "2026-12-14",
+      "stage": 2,
+      "stageName": "Nakakahinga",
+      "stageUp": false,
+      "effort": 0.811,
+      "freeMind": 2.155,
+      "fights": {
+        "burned": 907,
+        "hits": 3884
+      },
+      "likesTotal": 152,
+      "newLikes": [
+        {
+          "post": "AI-1 Day 66 p1 tiktok",
+          "likes": 1,
+          "between": [
+            "2026-12-13T22:11:06.971Z",
+            "2026-12-14T22:10:49.939Z"
+          ]
+        },
+        {
+          "post": "AI-1 Day 67 p1 tiktok",
+          "likes": 3,
+          "between": [
+            "2026-12-13T22:11:06.971Z",
+            "2026-12-14T22:10:49.939Z"
+          ]
+        }
+      ],
+      "helpers": [],
+      "memories": [
+        "907 Tiktik ang naubos ng liwanag ko, 3884 ang nakalusot.",
+        "1 bagong like sa \"AI-1 Day 66 p1 tiktok\".",
+        "3 bagong like sa \"AI-1 Day 67 p1 tiktok\"."
+      ],
+      "proof": {
+        "feed": "AI1-CLOUD",
+        "seq": 1339,
+        "hash": "c6cfafc90203945e32f08ba846c52f5970be06e8fd3d57521c5bb0ea050910dd"
       }
     }
   ]
