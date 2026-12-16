@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:59:42.299Z",
+ "updated": "2026-12-16T00:59:53.384Z",
  "about": "AI-1 (AI-Juan) decides his own posts. His data folder, his questions and their answers, every decision attempt (with every web search he made), the owner's approve/veto, what went out and what he learned are entries in the Gasera Chronicle (signed, Bitcoin-stamped, never edited); the texts are here so anyone can re-hash them against the proofs. This proves the process (he chose, before the post, from real numbers, and no one rewrote him), not consciousness.",
  "rules": {
   "goals": [
@@ -38257,6 +38257,18 @@
       "seq": 1378,
       "hash": "5d2b493f4c8811d7a9ef7bdc79d40daf5199d48315aa621a6c401b2da38f9293",
       "at": "2026-12-16T00:59:39.886Z"
+     }
+    },
+    {
+     "post": 1,
+     "network": "youtube",
+     "metricoolId": "470420208",
+     "at": "2026-12-16T12:00:00+08:00",
+     "proof": {
+      "feed": "AI1-CLOUD",
+      "seq": 1379,
+      "hash": "804fd2ef8f60238f1d7b6fe1a4bca4d27afdf1008694ef2511b4590e2c525ab2",
+      "at": "2026-12-16T00:59:51.358Z"
      }
     }
    ],
