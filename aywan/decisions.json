@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:39:13.433Z",
+ "updated": "2026-12-17T00:39:02.696Z",
  "about": "AI-1 (AI-Juan) decides his own posts. His data folder, his questions and their answers, every decision attempt (with every web search he made), the owner's approve/veto, what went out and what he learned are entries in the Gasera Chronicle (signed, Bitcoin-stamped, never edited); the texts are here so anyone can re-hash them against the proofs. This proves the process (he chose, before the post, from real numbers, and no one rewrote him), not consciousness.",
  "rules": {
   "goals": [
@@ -38881,7 +38881,36 @@
      "at": "2026-12-16T22:39:11.109Z"
     }
    },
-   "verdicts": [],
+   "verdicts": [
+    {
+     "post": 1,
+     "verdict": "approve",
+     "reason": "",
+     "at": "2026-12-16T22:52:41Z",
+     "comment": "https://github.com/JJDL/gasera-chronicle/issues/55#issuecomment-7788407572",
+     "textSha256": "6e171d1c7d0669bfb52ba89f1019972434d8fa18636be9da2f63d056a9f1f5aa",
+     "proof": {
+      "feed": "AI1-CLOUD",
+      "seq": 1399,
+      "hash": "5c9ae4cf205c5d1763c86614341821676882473f04bc7e9d5ac9148f12488956",
+      "at": "2026-12-17T00:38:35.084Z"
+     }
+    },
+    {
+     "post": 2,
+     "verdict": "approve",
+     "reason": "",
+     "at": "2026-12-16T22:52:41Z",
+     "comment": "https://github.com/JJDL/gasera-chronicle/issues/55#issuecomment-7788407572",
+     "textSha256": "6e171d1c7d0669bfb52ba89f1019972434d8fa18636be9da2f63d056a9f1f5aa",
+     "proof": {
+      "feed": "AI1-CLOUD",
+      "seq": 1400,
+      "hash": "e7047f79562aaef784a94e991cb413fca1d385a4b6b1890a038b7050e2873a56",
+      "at": "2026-12-17T00:38:35.141Z"
+     }
+    }
+   ],
    "ownerNotes": [],
    "made": [],
    "scheduled": [],
