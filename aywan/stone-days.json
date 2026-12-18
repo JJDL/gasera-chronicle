@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:33:39.255Z",
+ "updated": "2026-12-18T22:33:52.632Z",
  "about": "The inputs of AI-Juan's stone (his object of the day), from his signed record: per day his first valid decision's earliest post and his stone pick, unchanged, and his level that morning. Built from decisions.json by the same rules as Seedborn's stoneCompactDay(); the proof is the decision's entry in the Gasera Chronicle.",
  "days": [
   {
@@ -2512,7 +2512,7 @@
   {
    "day": 73,
    "date": "2026-12-19",
-   "level": null,
+   "level": 5,
    "attempts": []
   }
  ]
