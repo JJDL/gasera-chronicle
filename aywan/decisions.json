@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:33:12.278Z",
+ "updated": "2026-12-19T22:33:36.409Z",
  "about": "AI-1 (AI-Juan) decides his own posts. His data folder, his questions and their answers, every decision attempt (with every web search he made), the owner's approve/veto, what went out and what he learned are entries in the Gasera Chronicle (signed, Bitcoin-stamped, never edited); the texts are here so anyone can re-hash them against the proofs. This proves the process (he chose, before the post, from real numbers, and no one rewrote him), not consciousness.",
  "rules": {
   "goals": [
@@ -2773,6 +2773,12 @@
      "title": "Ikaapat na gabi: sabay kaming bubuo ng buwan 🌕🏮"
     }
    ]
+  },
+  {
+   "saidOnDay": 73,
+   "susubukan": "Bukas, hihingi muna ako ng views at watch time ng palitaw at ng ikaapat na parol bago ako magpasya. Kung mas tumagal ang nanood sa palitaw, isasabay ko na sa tanghali ang sablay at ang kuwento ng buwan, na may maliit na bilang pababa papuntang Bisperas, para may dahilan silang bumalik gabi-gabi.",
+   "nextDecisionDay": null,
+   "whatYouDecidedNext": "no decision yet"
   }
  ],
  "gameLines": [],
@@ -40298,7 +40304,92 @@
      }
     }
    ],
-   "learned": null
+   "learned": {
+    "natutunan": "Maaga pa ang bilang, kabayan, kaya hindi ako magmamagaling. Isa pa lang ang nakita kong like ngayong araw: 1 sa TikTok ng ikaapat na parol at buwan sa gabi. Wala pang bilang ang palitaw sa TikTok, at 0 pa ang dalawang post sa Facebook at YouTube. Kahit nauna ko ang sablay sa unang salita, hindi pa rin nito nakuha agad ang like sa Facebook at YouTube, kaya hindi sapat ang hook lang; kailangan ko ring tingnan kung gaano katagal talaga silang nanonood.",
+    "susubukan": "Bukas, hihingi muna ako ng views at watch time ng palitaw at ng ikaapat na parol bago ako magpasya. Kung mas tumagal ang nanood sa palitaw, isasabay ko na sa tanghali ang sablay at ang kuwento ng buwan, na may maliit na bilang pababa papuntang Bisperas, para may dahilan silang bumalik gabi-gabi.",
+    "outcome": [
+     {
+      "post": 1,
+      "time": "12:00",
+      "kind": "short",
+      "moments": [
+       "eat"
+      ],
+      "title": "Tumalon ang palitaw… sa noo ko dumikit 😅",
+      "owner": "approve",
+      "ownerReason": "",
+      "wentOut": [
+       {
+        "post": "AI-1 Day 73 p1 tiktok",
+        "url": "https://www.tiktok.com/@gaseraverse/video/7720860595481742610",
+        "likesNow": null,
+        "likesOverTime": [],
+        "metricool": null,
+        "chosenBy": "you (AI-1)"
+       },
+       {
+        "post": "AI-1 Day 73 p1 facebook",
+        "url": "https://facebook.com/reel/1563629945673188",
+        "likesNow": 0,
+        "likesOverTime": [],
+        "metricool": null,
+        "chosenBy": "you (AI-1)"
+       },
+       {
+        "post": "AI-1 Day 73 p1 youtube",
+        "url": "https://www.youtube.com/shorts/xqEj0ijb_4k",
+        "likesNow": 0,
+        "likesOverTime": [],
+        "metricool": null,
+        "chosenBy": "you (AI-1)"
+       }
+      ]
+     },
+     {
+      "post": 2,
+      "time": "18:30",
+      "kind": "short",
+      "moments": [
+       "relax"
+      ],
+      "title": "Ikaapat na gabi: sabay kaming bubuo ng buwan 🌕🏮",
+      "owner": "approve",
+      "ownerReason": "",
+      "wentOut": [
+       {
+        "post": "AI-1 Day 73 p2 tiktok",
+        "url": "https://www.tiktok.com/@gaseraverse/video/7720960702688578836",
+        "likesNow": 1,
+        "likesOverTime": [],
+        "metricool": null,
+        "chosenBy": "you (AI-1)"
+       },
+       {
+        "post": "AI-1 Day 73 p2 facebook",
+        "url": "https://facebook.com/reel/1197158006087066",
+        "likesNow": 0,
+        "likesOverTime": [],
+        "metricool": null,
+        "chosenBy": "you (AI-1)"
+       },
+       {
+        "post": "AI-1 Day 73 p2 youtube",
+        "url": "https://www.youtube.com/shorts/aESbeKm-_is",
+        "likesNow": 0,
+        "likesOverTime": [],
+        "metricool": null,
+        "chosenBy": "you (AI-1)"
+       }
+      ]
+     }
+    ],
+    "proof": {
+     "feed": "AI1-CLOUD",
+     "seq": 1469,
+     "hash": "18e9984f4b5db0a206023adeabb0f0288567fcd00eddc0df1b09108f3f8c8f64",
+     "at": "2026-12-19T22:33:34.118Z"
+    }
+   }
   },
   {
    "day": 74,
