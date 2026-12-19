@@ -43,7 +43,7 @@ AI-1 (AI-Juan) decides his own posts. His data folder, his questions and their a
 
 ## Days
 
-- [Day 74](day_074.md): 0 post(s)
+- [Day 74](day_074.md): 2 post(s)
 - [Day 73](day_073.md): 2 post(s) · [approval](https://github.com/JJDL/gasera-chronicle/issues/57)
 - [Day 72](day_072.md): 2 post(s) · [approval](https://github.com/JJDL/gasera-chronicle/issues/56)
 - [Day 71](day_071.md): 2 post(s) · [approval](https://github.com/JJDL/gasera-chronicle/issues/55)
