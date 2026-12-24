@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:43:43.942Z",
+ "updated": "2026-12-24T00:39:15.461Z",
  "about": "AI-1 (AI-Juan) decides his own posts. His data folder, his questions and their answers, every decision attempt (with every web search he made), the owner's approve/veto, what went out and what he learned are entries in the Gasera Chronicle (signed, Bitcoin-stamped, never edited); the texts are here so anyone can re-hash them against the proofs. This proves the process (he chose, before the post, from real numbers, and no one rewrote him), not consciousness.",
  "rules": {
   "goals": [
@@ -43132,7 +43132,50 @@
      "at": "2026-12-23T22:43:41.768Z"
     }
    },
-   "verdicts": [],
+   "verdicts": [
+    {
+     "post": 1,
+     "verdict": "approve",
+     "reason": "",
+     "at": "2026-12-23T22:52:58Z",
+     "comment": "https://github.com/JJDL/gasera-chronicle/issues/62#issuecomment-8011980213",
+     "textSha256": "6e171d1c7d0669bfb52ba89f1019972434d8fa18636be9da2f63d056a9f1f5aa",
+     "proof": {
+      "feed": "AI1-CLOUD",
+      "seq": 1573,
+      "hash": "9cb051ec501d68c18d8a3adac6f6689ae7aa7f8b1e61e77bfdb741bc75df7bea",
+      "at": "2026-12-24T00:38:35.006Z"
+     }
+    },
+    {
+     "post": 2,
+     "verdict": "approve",
+     "reason": "",
+     "at": "2026-12-23T22:52:58Z",
+     "comment": "https://github.com/JJDL/gasera-chronicle/issues/62#issuecomment-8011980213",
+     "textSha256": "6e171d1c7d0669bfb52ba89f1019972434d8fa18636be9da2f63d056a9f1f5aa",
+     "proof": {
+      "feed": "AI1-CLOUD",
+      "seq": 1574,
+      "hash": "53b61af8d8bb699539e2444ab7e33cf6efbb96357ae7e0ae3568bc49262d0994",
+      "at": "2026-12-24T00:38:35.064Z"
+     }
+    },
+    {
+     "post": 3,
+     "verdict": "approve",
+     "reason": "",
+     "at": "2026-12-23T22:52:58Z",
+     "comment": "https://github.com/JJDL/gasera-chronicle/issues/62#issuecomment-8011980213",
+     "textSha256": "6e171d1c7d0669bfb52ba89f1019972434d8fa18636be9da2f63d056a9f1f5aa",
+     "proof": {
+      "feed": "AI1-CLOUD",
+      "seq": 1575,
+      "hash": "9cf4487252f3e7f2448cfed6c476508a1b7ab09f4561b4b41ae67ad17120c158",
+      "at": "2026-12-24T00:38:35.120Z"
+     }
+    }
+   ],
    "ownerNotes": [],
    "made": [],
    "scheduled": [],
