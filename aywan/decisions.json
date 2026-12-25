@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T00:39:18.651Z",
+ "updated": "2026-12-25T00:50:35.196Z",
  "about": "AI-1 (AI-Juan) decides his own posts. His data folder, his questions and their answers, every decision attempt (with every web search he made), the owner's approve/veto, what went out and what he learned are entries in the Gasera Chronicle (signed, Bitcoin-stamped, never edited); the texts are here so anyone can re-hash them against the proofs. This proves the process (he chose, before the post, from real numbers, and no one rewrote him), not consciousness.",
  "rules": {
   "goals": [
@@ -43417,6 +43417,18 @@
       "hash": "14898c1ad1af00a91c179beb0e74cd37d244870149d0708ecadf9ba7653df17c",
       "at": "2026-12-24T10:39:58.469Z"
      }
+    },
+    {
+     "post": 3,
+     "url": "https://www.tiktok.com/@gaseraverse/video/7722887767318924551",
+     "video": null,
+     "captionIsHis": true,
+     "proof": {
+      "feed": "AI1-CLOUD",
+      "seq": 1605,
+      "hash": "12cc7fb20d5aa0e57433a4812600c191159570d81ddf57db3cfdb07cb822c5dd",
+      "at": "2026-12-25T00:50:33.326Z"
+     }
     }
    ],
    "learned": {
@@ -43830,7 +43842,23 @@
     }
    ],
    "ownerNotes": [],
-   "made": [],
+   "made": [
+    {
+     "post": 1,
+     "video": {
+      "sha256": "dd256809ea2b4e181ec5cf4078fee0544dbae5e59e0fb236d6e37bdc78c228ce",
+      "bytes": 15514957,
+      "url": "https://raw.githubusercontent.com/JJDL/gasera-releases/media/aywan/AIJuan_ai1_day_079_p1.mp4"
+     },
+     "at": "2026-12-25T10:00:00+08:00",
+     "proof": {
+      "feed": "AI1-CLOUD",
+      "seq": 1604,
+      "hash": "e615b4f7e70b69ad5278f5da5adc56300b34b571d964f379f5ea686a7c6b49f8",
+      "at": "2026-12-25T00:48:49.410Z"
+     }
+    }
+   ],
    "scheduled": [],
    "posted": [],
    "learned": null
