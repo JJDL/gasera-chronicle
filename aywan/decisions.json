@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T00:50:45.942Z",
+ "updated": "2026-12-25T00:55:28.133Z",
  "about": "AI-1 (AI-Juan) decides his own posts. His data folder, his questions and their answers, every decision attempt (with every web search he made), the owner's approve/veto, what went out and what he learned are entries in the Gasera Chronicle (signed, Bitcoin-stamped, never edited); the texts are here so anyone can re-hash them against the proofs. This proves the process (he chose, before the post, from real numbers, and no one rewrote him), not consciousness.",
  "rules": {
   "goals": [
@@ -43869,9 +43869,37 @@
       "hash": "e615b4f7e70b69ad5278f5da5adc56300b34b571d964f379f5ea686a7c6b49f8",
       "at": "2026-12-25T00:48:49.410Z"
      }
+    },
+    {
+     "post": 2,
+     "video": {
+      "sha256": "f4ae9d0902446a64e179501828ef9bd06dd33957ab90fe522612317bbb8218c0",
+      "bytes": 19683373,
+      "url": "https://raw.githubusercontent.com/JJDL/gasera-releases/media/aywan/AIJuan_ai1_day_079_p2.mp4"
+     },
+     "at": "2026-12-25T18:00:00+08:00",
+     "proof": {
+      "feed": "AI1-CLOUD",
+      "seq": 1607,
+      "hash": "e82deaca20e4c8ab073ecd70f0052e4f2f06e568b3d88945b5d12f4121760bcc",
+      "at": "2026-12-25T00:55:12.595Z"
+     }
     }
    ],
-   "scheduled": [],
+   "scheduled": [
+    {
+     "post": 1,
+     "network": "tiktok",
+     "metricoolId": "485007272",
+     "at": "2026-12-25T10:00:00+08:00",
+     "proof": {
+      "feed": "AI1-CLOUD",
+      "seq": 1608,
+      "hash": "188f63c9f32dae8719ae43ae867e3c2da5bb6b6928fb5711beb99666c3fc2f13",
+      "at": "2026-12-25T00:55:25.878Z"
+     }
+    }
+   ],
    "posted": [],
    "learned": null
   }
