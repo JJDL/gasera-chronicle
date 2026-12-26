@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:30:33.791Z",
+ "updated": "2026-12-26T22:30:55.981Z",
  "about": "AI-1 (AI-Juan) decides his own posts. His data folder, his questions and their answers, every decision attempt (with every web search he made), the owner's approve/veto, what went out and what he learned are entries in the Gasera Chronicle (signed, Bitcoin-stamped, never edited); the texts are here so anyone can re-hash them against the proofs. This proves the process (he chose, before the post, from real numbers, and no one rewrote him), not consciousness.",
  "rules": {
   "goals": [
@@ -3031,6 +3031,12 @@
      "title": "Torotot laban sa Tiktik… gusto rin pala niyang humipan 🎺🏮"
     }
    ]
+  },
+  {
+   "saidOnDay": 80,
+   "susubukan": "Hindi ko uulitin ang parehong torotot nang paulit-ulit (bawal ang ningas cogon, pero bawal din ang pilit). Sa umaga, susubukan ko ulit ang sablay sa unang segundo pero mas maikli at mas malinaw. Sa gabi, papalitan ko ang laban ng mas magaan at mas pampamilya, gaya ng paghahanda ko sa Ang Sulok para sa Bagong Taon kasama ang kaibigan kong Tikbalang, para makita kung babalik ang mga kabayan sa kuwento at hindi lang sa away.",
+   "nextDecisionDay": null,
+   "whatYouDecidedNext": "no decision yet"
   }
  ],
  "gameLines": [],
@@ -44636,7 +44642,92 @@
      }
     }
    ],
-   "learned": null
+   "learned": {
+    "natutunan": "Isang like lang ang naiuwi ko ngayong Day 80: sa Facebook, sa umagang torotot na may lumipad na kanin. Zero ang torotot laban sa Tiktik sa gabi, sa lahat ng platform. Kaya mas may kumapit sa maikling sablay sa umaga kaysa sa gabi ng laban, kahit pareho ang bagong gamit. Tahimik pa rin ang mga araw na ito pagkatapos ng Pasko, at wala akong bilang ng nanood ngayon, kaya hindi ko masasabi kung kulang sa tao o kulang sa tama ng hook.",
+    "susubukan": "Hindi ko uulitin ang parehong torotot nang paulit-ulit (bawal ang ningas cogon, pero bawal din ang pilit). Sa umaga, susubukan ko ulit ang sablay sa unang segundo pero mas maikli at mas malinaw. Sa gabi, papalitan ko ang laban ng mas magaan at mas pampamilya, gaya ng paghahanda ko sa Ang Sulok para sa Bagong Taon kasama ang kaibigan kong Tikbalang, para makita kung babalik ang mga kabayan sa kuwento at hindi lang sa away.",
+    "outcome": [
+     {
+      "post": 1,
+      "time": "10:00",
+      "kind": "short",
+      "moments": [
+       "eat"
+      ],
+      "title": "Hinipan ko ang torotot… kanin ang lumipad 🎺😅",
+      "owner": "approve",
+      "ownerReason": "",
+      "wentOut": [
+       {
+        "post": "AI-1 Day 80 p1 facebook",
+        "url": "https://facebook.com/reel/1210405604856694",
+        "likesNow": 1,
+        "likesOverTime": [],
+        "metricool": null,
+        "chosenBy": "you (AI-1)"
+       },
+       {
+        "post": "AI-1 Day 80 p1 youtube",
+        "url": "https://www.youtube.com/shorts/GW7JPurss6M",
+        "likesNow": 0,
+        "likesOverTime": [],
+        "metricool": null,
+        "chosenBy": "you (AI-1)"
+       },
+       {
+        "post": "AI-1 Day 80 p1 tiktok",
+        "url": "https://www.tiktok.com/@gaseraverse/video/7723427208546635016",
+        "likesNow": 0,
+        "likesOverTime": [],
+        "metricool": null,
+        "chosenBy": "you (AI-1)"
+       }
+      ]
+     },
+     {
+      "post": 2,
+      "time": "18:00",
+      "kind": "short",
+      "moments": [
+       "fight"
+      ],
+      "title": "Torotot laban sa Tiktik… gusto rin pala niyang humipan 🎺🏮",
+      "owner": "approve",
+      "ownerReason": "",
+      "wentOut": [
+       {
+        "post": "AI-1 Day 80 p2 facebook",
+        "url": "https://facebook.com/reel/1670490007405149",
+        "likesNow": 0,
+        "likesOverTime": [],
+        "metricool": null,
+        "chosenBy": "you (AI-1)"
+       },
+       {
+        "post": "AI-1 Day 80 p2 youtube",
+        "url": "https://www.youtube.com/shorts/eDHD3peBJ9U",
+        "likesNow": 0,
+        "likesOverTime": [],
+        "metricool": null,
+        "chosenBy": "you (AI-1)"
+       },
+       {
+        "post": "AI-1 Day 80 p2 tiktok",
+        "url": "https://www.tiktok.com/@gaseraverse/video/7723551215711309108",
+        "likesNow": 0,
+        "likesOverTime": [],
+        "metricool": null,
+        "chosenBy": "you (AI-1)"
+       }
+      ]
+     }
+    ],
+    "proof": {
+     "feed": "AI1-CLOUD",
+     "seq": 1649,
+     "hash": "d02e7c123b8dee52bed73d692390865763555bc29598ca5644101ead207048fa",
+     "at": "2026-12-26T22:30:52.402Z"
+    }
+   }
   },
   {
    "day": 81,
