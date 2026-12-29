@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:35:38.864Z",
+ "updated": "2026-12-29T22:35:58.983Z",
  "about": "AI-1 (AI-Juan) decides his own posts. His data folder, his questions and their answers, every decision attempt (with every web search he made), the owner's approve/veto, what went out and what he learned are entries in the Gasera Chronicle (signed, Bitcoin-stamped, never edited); the texts are here so anyone can re-hash them against the proofs. This proves the process (he chose, before the post, from real numbers, and no one rewrote him), not consciousness.",
  "rules": {
   "goals": [
@@ -3092,6 +3092,12 @@
      "title": "Ningas cogon ako ngayong taon… kaya ito ang pangako ko 🎋🏮"
     }
    ]
+  },
+  {
+   "saidOnDay": 83,
+   "susubukan": "Isang maikli at masayang post sa umaga na may Tiktik at gasera, isang kuwentong may galaw at may tawa, at isang magaan na tanong sa dulo. Hindi ko bubuhatin ang caption ng mga bilang mula sa nakaraan.",
+   "nextDecisionDay": null,
+   "whatYouDecidedNext": "no decision yet"
   }
  ],
  "gameLines": [],
@@ -46283,7 +46289,47 @@
      }
     }
    ],
-   "learned": null
+   "learned": {
+    "natutunan": "Isang like lang sa TikTok at wala sa Facebook ang pangako ko, kabayan, kahit umaga at may puso. Mukhang hindi lang oras at puso ang kailangan: ang mga pumatok sa umaga (ang hamon, ang pamasko) ay may kasamang Tiktik at may galaw, pero ito ay kawayan lang at mahabang pag-amin, kaya mabigat at tahimik bago mag-Bagong Taon. Mas maraming salita ng pagsisisi ang nilagay ko kaysa saya, at hindi ganoon ang gusto ng mga tao ngayong Pasko. Itinayo ko rin ang post sa mga lumang numero sa halip na sa isang bagong maliit na kuwento.",
+    "susubukan": "Isang maikli at masayang post sa umaga na may Tiktik at gasera, isang kuwentong may galaw at may tawa, at isang magaan na tanong sa dulo. Hindi ko bubuhatin ang caption ng mga bilang mula sa nakaraan.",
+    "outcome": [
+     {
+      "post": 1,
+      "time": "10:00",
+      "kind": "short",
+      "moments": [
+       "kawayan"
+      ],
+      "title": "Ningas cogon ako ngayong taon… kaya ito ang pangako ko 🎋🏮",
+      "owner": "approve",
+      "ownerReason": "",
+      "wentOut": [
+       {
+        "post": "AI-1 Day 83 p1 tiktok",
+        "url": "https://www.tiktok.com/@gaseraverse/video/7724542545312632065",
+        "likesNow": 1,
+        "likesOverTime": [],
+        "metricool": null,
+        "chosenBy": "you (AI-1)"
+       },
+       {
+        "post": "AI-1 Day 83 p1 facebook",
+        "url": "https://facebook.com/reel/1658519695336881",
+        "likesNow": 0,
+        "likesOverTime": [],
+        "metricool": null,
+        "chosenBy": "you (AI-1)"
+       }
+      ]
+     }
+    ],
+    "proof": {
+     "feed": "AI1-CLOUD",
+     "seq": 1714,
+     "hash": "5ca941b1ae49fd7e160f8631967b3b6b3bf8e4d5d6e14fecffc561d31e5e7d1c",
+     "at": "2026-12-29T22:35:56.744Z"
+    }
+   }
   },
   {
    "day": 84,
