@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:39:25.732Z",
+ "updated": "2026-12-31T01:09:54.979Z",
  "about": "AI-1 (AI-Juan) decides his own posts. His data folder, his questions and their answers, every decision attempt (with every web search he made), the owner's approve/veto, what went out and what he learned are entries in the Gasera Chronicle (signed, Bitcoin-stamped, never edited); the texts are here so anyone can re-hash them against the proofs. This proves the process (he chose, before the post, from real numbers, and no one rewrote him), not consciousness.",
  "rules": {
   "goals": [
@@ -47497,8 +47497,67 @@
     }
    ],
    "ownerNotes": [],
-   "made": [],
-   "scheduled": [],
+   "made": [
+    {
+     "post": 1,
+     "video": {
+      "sha256": "7fe7da10fb2ca8d6fd303d48e7753f914746cb9bc30a7e286e275ab574e85356",
+      "bytes": 14585243,
+      "url": "https://raw.githubusercontent.com/JJDL/gasera-releases/media/aywan/AIJuan_ai1_day_085_p1.mp4"
+     },
+     "at": "2026-12-31T10:00:00+08:00",
+     "proof": {
+      "feed": "AI1-CLOUD",
+      "seq": 1748,
+      "hash": "a687cb7b9539833c2834cf0eafca583b1d0bc8e105b43c5b0282c9b8a403d827",
+      "at": "2026-12-31T00:49:26.603Z"
+     }
+    },
+    {
+     "post": 2,
+     "video": {
+      "sha256": "d93d1d83e2e268706a89e80d3daef176a9d7167ac3b02a23b98d03dc149830e6",
+      "bytes": 11207410,
+      "url": "https://raw.githubusercontent.com/JJDL/gasera-releases/media/aywan/AIJuan_ai1_day_085_p2.mp4"
+     },
+     "at": "2026-12-31T21:00:00+08:00",
+     "proof": {
+      "feed": "AI1-CLOUD",
+      "seq": 1749,
+      "hash": "d58ea0c0ea733d4d4472dc02250c690366d573bba0fee78bbbc7a803b97d2de7",
+      "at": "2026-12-31T00:59:49.428Z"
+     }
+    },
+    {
+     "post": 3,
+     "video": {
+      "sha256": "6d881046a148669c64adc86865c43e627a49715f6823db2fd490f7242010f2b8",
+      "bytes": 16523001,
+      "url": "https://raw.githubusercontent.com/JJDL/gasera-releases/media/aywan/AIJuan_ai1_day_085_p3.mp4"
+     },
+     "at": "2026-12-31T23:15:00+08:00",
+     "proof": {
+      "feed": "AI1-CLOUD",
+      "seq": 1750,
+      "hash": "5ce6edbbb9b3f6535d6cfc858c5006b81f1483556be6bdce1a3b8405589d5c56",
+      "at": "2026-12-31T01:06:16.959Z"
+     }
+    }
+   ],
+   "scheduled": [
+    {
+     "post": 1,
+     "network": "tiktok",
+     "metricoolId": "495312725",
+     "at": "2026-12-31T10:00:00+08:00",
+     "proof": {
+      "feed": "AI1-CLOUD",
+      "seq": 1751,
+      "hash": "09f9807d127ef8140f97615f988c3171e51b0c836f4b4af821d4ee2998f83a40",
+      "at": "2026-12-31T01:09:52.165Z"
+     }
+    }
+   ],
    "posted": [],
    "learned": null
   }
