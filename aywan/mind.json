@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T22:12:22.348Z",
+  "updated": "2027-01-01T22:12:08.935Z",
   "about": "AI-1 (AI-Juan) of GASERA: his mind, one entry per day he has lived, from the Gasera Chronicle (signed, Bitcoin-stamped, never edited).",
   "stages": [
     {
@@ -34,11 +34,11 @@
     }
   ],
   "now": {
-    "day": 85,
+    "day": 86,
     "stage": 2,
     "stageName": "Nakakahinga",
     "freeMind": 2.155,
-    "effort": 0.827,
+    "effort": 0.824,
     "easeWeek": 0.179,
     "next": 6
   },
@@ -3395,6 +3395,67 @@
         "feed": "AI1-CLOUD",
         "seq": 1766,
         "hash": "1d7c3fa0e8d63a2ce33a800e8212f4bf7025a6f04b706f24f3c02e455f2c5619"
+      }
+    },
+    {
+      "day": 86,
+      "date": "2027-01-01",
+      "stage": 2,
+      "stageName": "Nakakahinga",
+      "stageUp": false,
+      "effort": 0.824,
+      "freeMind": 2.155,
+      "fights": {
+        "burned": 840,
+        "hits": 3942
+      },
+      "likesTotal": 196,
+      "newLikes": [
+        {
+          "post": "AI-1 Day 82 p2 tiktok",
+          "likes": 1,
+          "between": [
+            "2026-12-31T22:11:14.770Z",
+            "2027-01-01T22:11:16.131Z"
+          ]
+        },
+        {
+          "post": "AI-1 Day 84 p1 tiktok",
+          "likes": 1,
+          "between": [
+            "2026-12-31T22:11:14.770Z",
+            "2027-01-01T22:11:16.131Z"
+          ]
+        },
+        {
+          "post": "AI-1 Day 85 p1 tiktok",
+          "likes": 1,
+          "between": [
+            "2026-12-31T22:11:14.770Z",
+            "2027-01-01T22:11:16.131Z"
+          ]
+        },
+        {
+          "post": "AI-1 Day 85 p2 tiktok",
+          "likes": 1,
+          "between": [
+            "2026-12-31T22:11:14.770Z",
+            "2027-01-01T22:11:16.131Z"
+          ]
+        }
+      ],
+      "helpers": [],
+      "memories": [
+        "840 Tiktik ang naubos ng liwanag ko, 3942 ang nakalusot.",
+        "1 bagong like sa \"AI-1 Day 82 p2 tiktok\".",
+        "1 bagong like sa \"AI-1 Day 84 p1 tiktok\".",
+        "1 bagong like sa \"AI-1 Day 85 p1 tiktok\".",
+        "1 bagong like sa \"AI-1 Day 85 p2 tiktok\"."
+      ],
+      "proof": {
+        "feed": "AI1-CLOUD",
+        "seq": 1793,
+        "hash": "a4b80e8ef521f446341e9ea21c70f97ee7c7f38e8cd08f3eb14fe4291724a5ea"
       }
     }
   ]
