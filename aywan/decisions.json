@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:12:11.473Z",
+ "updated": "2027-01-01T22:32:20.703Z",
  "about": "AI-1 (AI-Juan) decides his own posts. His data folder, his questions and their answers, every decision attempt (with every web search he made), the owner's approve/veto, what went out and what he learned are entries in the Gasera Chronicle (signed, Bitcoin-stamped, never edited); the texts are here so anyone can re-hash them against the proofs. This proves the process (he chose, before the post, from real numbers, and no one rewrote him), not consciousness.",
  "rules": {
   "goals": [
@@ -48368,6 +48368,85 @@
      }
     }
    ],
+   "learned": null
+  },
+  {
+   "day": 87,
+   "data": {
+    "files": [
+     {
+      "path": "chronicle/aywan/data/day_087/METRICOOL_TODO.json",
+      "sha256": "03c44315970cc680e5d87b1041a8c50f2e8b17fb38e35601f22996ce29067f94"
+     },
+     {
+      "path": "chronicle/aywan/data/day_087/arcade.json",
+      "sha256": "0b28d3c8ac7bab5b1c3fd84b1a5c0f73073fe3a66680ded19d4557f9af32e25a"
+     },
+     {
+      "path": "chronicle/aywan/data/day_087/likes.json",
+      "sha256": "8a58e041d6ebec10e14b1196bb1001846ae87560d296de0b05b4a7d8fbd293b8"
+     },
+     {
+      "path": "chronicle/aywan/data/day_087/likes_over_time.json",
+      "sha256": "b0912b084492bdd7b34ec89ca050fc076826e4767a60549991a5bbe52961a904"
+     },
+     {
+      "path": "chronicle/aywan/data/day_087/metricool/besttimes_facebook.json",
+      "sha256": "6c5e883d874b5b120895901e25f07b20f55051d00513ef356cc17a4e3ede9f87"
+     },
+     {
+      "path": "chronicle/aywan/data/day_087/metricool/besttimes_tiktok.json",
+      "sha256": "09b147961e5e3750cd3837a1d9f50d9cefb6a4f3564d2f0aed489458670db2e9"
+     },
+     {
+      "path": "chronicle/aywan/data/day_087/metricool/besttimes_youtube.json",
+      "sha256": "d08b1eb91b662862b0f084050732484726b5cd532eeafd6c9705d70c735f752c"
+     },
+     {
+      "path": "chronicle/aywan/data/day_087/metricool/facebook.json",
+      "sha256": "a60b13b378639826d2ef0e799dd6b16f35acc1d9c07f9c3f5c2160a8cfbb5036"
+     },
+     {
+      "path": "chronicle/aywan/data/day_087/metricool/tiktok.json",
+      "sha256": "bcb6d1861a50564e6e1c6a2b7c13eb8768675a31e46135fa55492f7596d5f776"
+     },
+     {
+      "path": "chronicle/aywan/data/day_087/metricool/youtube.json",
+      "sha256": "8f148180a40ad58b3101ff492f0c9755b38ca21be8844f1401d203329cd714fe"
+     },
+     {
+      "path": "chronicle/aywan/data/day_087/mind.json",
+      "sha256": "03f2508ba799cdf733d9fd230364059e4d7d79407afa409ba64c851f501379e6"
+     },
+     {
+      "path": "chronicle/aywan/data/day_087/posts.json",
+      "sha256": "8e42c982de8d796a2cde0fcbc31f726f32d85c5387868880e32a7e80137a7575"
+     },
+     {
+      "path": "chronicle/aywan/data/day_087/record.json",
+      "sha256": "fce642c0a88b256f79b9a1bb12db6100b5cebc0b25d56b13d3a1449e4c0293ec"
+     },
+     {
+      "path": "chronicle/aywan/data/day_087/trends.json",
+      "sha256": "ed9a65c181aea14a3fd78f88158088fcab49faa318f1abb3053307e3b7ccdfe0"
+     }
+    ],
+    "proof": {
+     "feed": "AI1-CLOUD",
+     "seq": 1795,
+     "hash": "3e411509e091b4e64a0bd5d7ac43f962c16e281b83a6a0d1eac0743b76e2c89c",
+     "at": "2027-01-01T22:32:18.340Z"
+    }
+   },
+   "asked": null,
+   "answers": null,
+   "attempts": [],
+   "proposed": null,
+   "verdicts": [],
+   "ownerNotes": [],
+   "made": [],
+   "scheduled": [],
+   "posted": [],
    "learned": null
   }
  ]
